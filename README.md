@@ -16,7 +16,7 @@ Three datasets are used:
 - `Model.csv`: Cell line metadata and cancer lineage information.
 The original datasets are stored in the designted `P00_Final_Project_Data` folder on Colcalc.
 
-##3. Repository Strutcure
+## 3. Repository Strutcure
 -`README.md`: Project description, data sources and instructions.
 - `Final Project Code.ipynb`: Complete R notebook containing data processing, statistical analysis, visualization and result export.
 
