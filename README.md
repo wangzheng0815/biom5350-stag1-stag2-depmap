@@ -3,11 +3,11 @@
 BIOM5330 Final Project
 Author: ZHENG WANG
 
-##1. Overview
+## 1. Overview
 This project investigates whether STAG1 dependency is stronger in cancer cell lines with STAG2 loss-of-function (LoF) Mutations using publicly avaiable DepMap Data.
 The aim is to evaluate a prebiously reported synthetic lethal relationship and examine association after accounting for cancer lineage.
 
-##2. Data source
+## 2. Data source
 All input datasets were obtained from DepMap Portal
 https://depmap.org/portal/download/all/
 Three datasets are used:
