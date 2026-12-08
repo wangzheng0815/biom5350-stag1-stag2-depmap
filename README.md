@@ -3,7 +3,7 @@ Analysis of STAG1 dependency in STAG2-mutant cancer cell lines using DepMap data
 
 # STAG1 Dependency in STAG2-Mutant cancer cell lines
 
-BIOM5530 Final Project
+BIOM5330 Final Project
 Author: ZHENG WANG
 
 ##1. Overview
