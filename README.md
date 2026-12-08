@@ -1,6 +1,3 @@
-# biom5350-stag1-stag2-depmap
-Analysis of STAG1 dependency in STAG2-mutant cancer cell lines using DepMap data.
-
 # STAG1 Dependency in STAG2-Mutant cancer cell lines
 
 BIOM5330 Final Project
