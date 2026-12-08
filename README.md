@@ -109,3 +109,11 @@ Code comments and Markdown explanations are included throughout the notebook.
 The notebook is designed to run sequentially from data import to result export.
 
 The input datasets must come from the same DepMap release. R session information is saved to document the computational environment used for the analysis.
+
+## 10. AI Use Statement
+
+ChatGPT was used throughout this project to assist with analysis planning, R coding, debugging, statistical method selection, result interpretation, visualization, and documentation. I used AI to better understand unfamiliar functions and statistical methods, including the Wilcoxon rank-sum test, Fligner–Killeen test, and HC3 robust standard errors.
+
+I reviewed the suggested code and evaluated its suitability for my research question. I checked data dimensions, duplicate ModelIDs, missing values, parsing issues, mutation classifications, and sample sizes throughout the analysis. I also reviewed the statistical outputs and their biological interpretation.
+
+I take responsibility for the final analysis, methodological choices, and conclusions. The AI conversation history and analysis planning document are provided separately.
