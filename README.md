@@ -1,6 +1,6 @@
 # STAG1 Dependency in STAG2-Mutant cancer cell lines
 
-BIOM5330 Final Project
+BIOM5350 Final Project
 Author: ZHENG WANG
 
 ## 1. Overview
